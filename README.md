@@ -94,7 +94,7 @@ ETFは企業決算の営業利益・業績格付けを流用せず、基準価�
 
 最初に `python3 -m pip install -r scripts/requirements.txt` を実行します。`python3 scripts/check.py` で公開ポリシーと記事メタデータを検証します。
 
-Jekyll と Node.js が使える環境では、`npm install --no-save --package-lock=false playwright` と `npx playwright install chromium` でブラウザー検証を準備し、`python3 scripts/check.py --full` を実行すると、ビルドと生成ページの検証まで行えます。
+Jekyll と Node.js が使える環境では、`npm ci --prefix scripts --ignore-scripts` と `scripts/node_modules/.bin/playwright install chromium` でブラウザー検証を準備し、`python3 scripts/check.py --full` を実行すると、ビルドと生成ページの検証まで行えます。
 
 PRの `Research and Jekyll checks` はJekyllビルド、生成HTMLの相互リンク・アンカー・CSS・動的件数、390px/1280pxの横はみ出し・HTTPエラー・表見出し・キーボードフォーカスを検証します。CI では GitHub Pages 用のビルド後に `python3 scripts/check.py --built-site` を使用し、同一企業の複数期の表示も別途確認します。画面画像はActionsの `research-preview` artifactで確認できます。このworkflowにデプロイ処理はありません。公開方式は従来のmainブランチからのGitHub Pagesを維持します。
 

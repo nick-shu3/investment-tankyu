@@ -8,8 +8,10 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
       - name: Publication policy and article metadata
@@ -17,13 +19,13 @@ jobs:
           python3 -m pip install -r scripts/requirements.txt
           python3 scripts/check.py
       - name: Build Jekyll (no deployment)
-        uses: actions/jekyll-build-pages@v1
+        uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1
         with:
           destination: ./_site
       - name: Install browser test dependencies
         run: |
-          npm install --no-save --package-lock=false playwright
-          npx playwright install --with-deps chromium
+          npm ci --prefix scripts --ignore-scripts --no-audit --no-fund
+          scripts/node_modules/.bin/playwright install --with-deps chromium
       - name: Check generated pages and desktop and mobile layouts
         run: python3 scripts/check.py --built-site
       - name: Prepare temporary second-period fixture
@@ -35,7 +37,7 @@ jobs:
           Path('_articles/fixture-test.md').write_text(src)
           PYFIX
       - name: Build fixture site (no deployment)
-        uses: actions/jekyll-build-pages@v1
+        uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1
         with:
           destination: ./_site_fixture
       - name: Check temporary company history
@@ -52,7 +54,7 @@ jobs:
           rm _articles/fixture-test.md
       - name: Save review screenshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: research-preview
           path: qa-screenshots/

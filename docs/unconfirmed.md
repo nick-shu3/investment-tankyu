@@ -298,6 +298,11 @@
 - 次の確認先：SpaceX・Starlink・Qualcommの続報、公式飛行結果と決算・SEC。技術進展を確定的な収益へ換算しない。
 - 根拠：[Qualcomm公式](https://www.qualcomm.com/news/releases/2026/11/spacex-selects-qualcomm-to-accelerate-starlink-mobile-s-nationwi)、[SpaceX飛行計画](https://www.spacex.com/launches/starship-flight-15/)。報道のURL・確認範囲は関連記事に記載。
 
+## SpaceX・Tesla｜事業統合協議の打ち切り（2026年12月12日確認）
+
+- 先行開示と両社の12月7日付8-Kを照合。[SpaceX](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm)は価格などで合意できず独立戦略を続けると説明。[Tesla](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm)は評価額などで合意できず、委員会と助言契約を終了したと報告。
+- 既存契約・協業への影響、打ち切りに伴う費用、Teslaの最新保有状況は未確認。両社のIRと次回の10-K・10-Qで確認する。[SpaceX Q3](../_articles/spacex-2026-q3.md)・[Tesla Q3](../_articles/tesla-2026-q3.md)。
+
 ## 米国AIデータセンター政策｜2026年11月20日の課税発言
 
 関連記事：[海外データセンター課税発言とAI株急落](../_columns/ai-data-center-policy-20261121.md)

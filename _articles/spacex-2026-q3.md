@@ -3,7 +3,7 @@ title: "SpaceX 2026年Q3決算｜成長のSI、利益のConnectivity、投資の
 company_id: spacex
 period: 2026-Q3
 published: "2026-10-28"
-updated: "2026-11-20"
+updated: "2026-12-12"
 announcement: "2026-10-20"
 review_status: 公式資料照合・AI分析
 rating: 好調
@@ -170,7 +170,15 @@ S1の全ロケット合計35回を、Starshipの打ち上げ回数として使�
 
 11月4日のQualcomm公式発表で、Starlink Mobileの地上5G網を2027年から展開する計画を確認した。Flight 15の上段回収に関する報道と確認上の留意点も、[重要ニュースの分析]({{ '/columns/spacex-starlink-mobile-20261120.html' | relative_url }})へまとめた。これらはQ3末後の情報であり、本記事の四半期売上・利益・CFへ加算しない。決算に対する10月28日の業績評価は保持する。
 
+## 期末後の重要ニュース（2026年12月12日追記）
+
+SpaceXは10月20日の決算説明会でTeslaとの事業統合を検討する特別委員会の設置を発表した（Q3 10-Q、S2）。12月7日付の8-Kでは、価格やその他の条件で合意できなかったため検討を打ち切り、取締役会が委員会を解散したと説明した。SpaceXは独立した戦略の遂行に注力するとしている。既存の契約や協業への影響、打ち切りに伴う費用は同8-Kで明らかにされていない。今後のIRとSEC提出資料で確認する。[S3]
+
+[Tesla側の開示と会計上の確認点]({{ '/articles/tesla-2026-q3.html' | relative_url }})
+
 <h2 id="sources">出典・計算方法</h2>
+
+- **S3：[SpaceX Form 8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm)**（2026年12月7日提出、12月12日確認）：Item 8.01。
 
 - **S1：[SpaceX 2026年Q3決算発表資料（SEC Exhibit 99.1）](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm)**（2026年10月20日発表）：主要業績、事業別データ、損益計算書、貸借対照表、CF計算書、買収、指標定義。
 - **S2：[SpaceX 2026年Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)**：注記8・9・15・17・20、Liquidity and Capital Resources、Summary of Cash Flows。
@@ -186,3 +194,5 @@ S1の全ロケット合計35回を、Starshipの打ち上げ回数として使�
 
 
 - 2026年11月20日：期末後の地上5G網計画・Flight 15の確認記事への導線を追加。Q3決算値と評価日は維持。
+
+- 2026年12月12日：Teslaとの事業統合の検討打ち切りを期末後の事象として追記。

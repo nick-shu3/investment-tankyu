@@ -324,6 +324,12 @@
 
 - 11月25日の最新確認：米国11月24日終値81.91ドルで公開価格83ドルを下回ったことを確認。市場価格のみの部分更新。出典と計算式は関連記事A1〜A3。Nasdaq一次データと要因別寄与度は未照合、長期仮説は維持、株価評価は未実施。
 
+## Anthropic｜段階的なロックアップ解除（2026年12月7日）
+
+- 状態：一部確認。[SEC最終目論見書（424B4）](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)（目論見書11月18日、SEC提出11月19日、確認12月7日 JST）p.318–320、334–335を照合。12月15日・1月5日はいずれも米東部時間午前6時（JST同日20時）から。各回のClass A・N合計上限は3億300万株。
+- 過去の「解除日程未確認」は上記2回について部分解消。実際の売却・流通株数、短期株価への寄与、以後の決算連動日程は継続確認。解除後のSEC開示・Nasdaq市場データ、会社IRを照合する。
+- [IPO後の需給記事](../_columns/anthropic-ipo-stabilization-20261122.md)・[企業監視ページ](../companies/anthropic.md)を更新。製品・財務全般は今回の再調査対象外。
+
 ## NVIDIA｜CEO復帰と独立調査の継続
 
 関連記事：[継続確認コラム](../_columns/nvidia-governance-investigation-20261110.md)
@@ -376,14 +382,14 @@ NVIDIAのCEO人事と調査の確認状態を追加。ほかの銘柄の確認�
 - 次の確認：公開後の日付・履歴・トップ導線を照合。具体的なサービス・制度の利用を扱う記事へ発展させる場合は、提供元の公式条件、資格、税、期限、退出をその時点で確認する。
 - 根拠：[金融庁](https://www.fsa.go.jp/policy/nisa2/invest/index.html)、[国民生活センター](https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen545.html)。
 
+## 日銀｜2026年12月の利上げ観測
+
+- 状態：会合前。最終確認日：2026年12月12日（JST）。[日銀の10月会合の決定](https://www.boj.or.jp/about/organization/policyboard/pb_geppo/data/pbgp2610a.pdf)で現行方針1.25％程度、[公表予定](https://www.boj.or.jp/about/calendar/)で12月17〜18日の会合と18日15時30分の会見予定を確認。[共同通信12月6日配信](https://www.oanda.jp/lab-education/market_news/kn_2026120601000481/)は1.5％程度への引き上げ観測を報道。
+- 未確認：会合の決定・適用時期、企業や住宅ローンの金利改定。次回は[日銀公表文](https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm)と各社の開示を確認。[関連記事](../_columns/boj-rate-outlook-20261207.md)。
+
 ## 楽天証券｜第3報の部分解消と継続確認（2026年12月5日）
 
 - 関連記事：[漏えいの継続確認](../_columns/rakuten-securities-data-breach-20261118.md)、[金融機関選択](../_columns/rakuten-securities-switch-consideration-20261125.md)。状態：一部確認。上記11月時点の未確認事項を本記録で補足する。
 - 確認済み：第3報の本文1〜8を直接照合。APIの脆弱性、WAF迂回の遮断設定漏れ、必要な異例申請の欠落が会社から説明された。初稿の取材報道との違いを記事へ明記。対策・補償検討も説明されたが、調査終了・一律補償の決定とは扱わない。
 - 継続確認：フォレンジック調査の結論、再発防止策の完了・有効性、補償の具体条件、個別通知、訴訟・行政対応の進展。技術的な独立検証、個人の漏えい範囲・口座操作の確認は未実施。
 - 次の確認先：会社の追加公式告知・調査結果・FAQ、関係当局の公表。根拠：[第3報](https://www.rakuten-sec.co.jp/web/info/info20261204-02.html)（公表12月4日、確認12月5日）。過去の情報確認日を一括更新せず、他社や制度の再検証とは区別する。
-
-## 日銀｜2026年12月の利上げ観測
-
-- 状態：会合前。最終確認日：2026年12月7日（JST）。[日本銀行](https://www.boj.or.jp/)で現行方針1.25％程度と12月17〜18日の会合予定を確認。[共同通信12月6日配信](https://www.oanda.jp/lab-education/market_news/kn_2026120601000481/)は1.5％程度への引き上げ観測を報道。
-- 未確認：会合の決定・適用時期、企業や住宅ローンの金利改定。次回は[日銀公表文](https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm)と各社の開示を確認。[関連記事](../_columns/boj-rate-outlook-20261207.md)。

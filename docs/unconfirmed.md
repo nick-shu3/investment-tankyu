@@ -387,6 +387,11 @@ NVIDIAのCEO人事と調査の確認状態を追加。ほかの銘柄の確認�
 - 次の確認：公開後の日付・履歴・トップ導線を照合。具体的なサービス・制度の利用を扱う記事へ発展させる場合は、提供元の公式条件、資格、税、期限、退出をその時点で確認する。
 - 根拠：[金融庁](https://www.fsa.go.jp/policy/nisa2/invest/index.html)、[国民生活センター](https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen545.html)。
 
+## 日銀｜2026年12月の利上げ観測
+
+- 状態：会合前。最終確認日：2026年12月12日（JST）。[日銀の10月会合の決定](https://www.boj.or.jp/about/organization/policyboard/pb_geppo/data/pbgp2610a.pdf)で現行方針1.25％程度、[公表予定](https://www.boj.or.jp/about/calendar/)で12月17〜18日の会合と18日15時30分の会見予定を確認。[共同通信12月6日配信](https://www.oanda.jp/lab-education/market_news/kn_2026120601000481/)は1.5％程度への引き上げ観測を報道。
+- 未確認：会合の決定・適用時期、企業や住宅ローンの金利改定。次回は[日銀公表文](https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm)と各社の開示を確認。[関連記事](../_columns/boj-rate-outlook-20261207.md)。
+
 ## 楽天証券｜第3報の部分解消と継続確認（2026年12月5日）
 
 - 関連記事：[漏えいの継続確認](../_columns/rakuten-securities-data-breach-20261118.md)、[金融機関選択](../_columns/rakuten-securities-switch-consideration-20261125.md)。状態：一部確認。上記11月時点の未確認事項を本記録で補足する。

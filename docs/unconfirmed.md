@@ -407,4 +407,5 @@ NVIDIAのCEO人事と調査の確認状態を追加。ほかの銘柄の確認�
 ## 食品の消費税減税｜施行後に確認する点
 
 - 12月14日の可決と成立、政府資料の適用予定期間と税率を12月16日に確認。[審議経過](https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE342E.htm)・[制度資料](https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261116/01_siryou1.pdf)。
-- 未確認：公布番号、対象・経過措置の実務、家計支出と各社の価格転嫁・販売数量の実績。官報、関係省庁の案内、企業月次・決算を確認。[関連記事](../_columns/food-consumption-tax-20261216.md)。
+- 一定の予約販売・通信販売に従来の8％を適用する経過措置を12月17日に確認。[政府の説明資料（PDF）](https://www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261106/04_doc04-3.pdf)。
+- 未確認：法律番号・公布日、施行に向けた追加の実務案内、家計支出と各社の価格転嫁・販売数量の実績。官報、関係省庁の案内、企業月次・決算を確認。[関連記事](../_columns/food-consumption-tax-20261216.md)。

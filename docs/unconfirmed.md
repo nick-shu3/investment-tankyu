@@ -403,3 +403,8 @@ NVIDIAのCEO人事と調査の確認状態を追加。ほかの銘柄の確認�
 
 - [第4報](https://www.rakuten-sec.co.jp/web/company/newsrelease/pdf/press2026121101.pdf)はお詫びの対象を約271万件と公表し、一人あたり2,000円相当を支払う方針を記載。支払い方法・時期、件数と人数の対応、未開設者・退会者の具体的な扱い、補償の適用範囲は追加案内を確認する。
 - [KARTE告知](https://www.rakuten-sec.co.jp/web/info/info20261210-02.html)は別事案。楽天証券が記載した項目・上限と委託先側の影響を区別し、対象顧客への案内と続報を確認する。両資料を2026年12月12日に照合。[関連記事](../_columns/rakuten-securities-data-breach-20261118.md)。
+
+## 食品の消費税減税｜施行後に確認する点
+
+- 12月14日の可決と成立、政府資料の適用予定期間と税率を12月16日に確認。[審議経過](https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE342E.htm)・[制度資料](https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261116/01_siryou1.pdf)。
+- 未確認：公布番号、対象・経過措置の実務、家計支出と各社の価格転嫁・販売数量の実績。官報、関係省庁の案内、企業月次・決算を確認。[関連記事](../_columns/food-consumption-tax-20261216.md)。
